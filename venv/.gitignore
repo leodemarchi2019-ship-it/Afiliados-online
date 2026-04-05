@@ -1,0 +1,15 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Python
+__pycache__/
+venv/
+.env
+
+# Node/ESLint
+node_modules/
+package-lock.json
+
+# Dados (Não queremos subir os JSONs de preços, apenas o código)
+*.json
+
+# Sistema
+.vscode/

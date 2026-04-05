@@ -1,0 +1,357 @@
+{
+    "status": "Online",
+    "produtos_monitorados": 50,
+    "lista": [
+        {
+            "nome": "Electrolux Kit 12 Potes Herm\u00e9ticos de Pl\u00e1stico Retangulares, Multiuso, Veda\u00e7\u00e3o Silicone, BPA Free, Porta Mantimentos",
+            "preco": "89,00",
+            "link": "https://www.amazon.com.br/dp/B09XJL4B9H?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "89,00"
+        },
+        {
+            "nome": "Sanduicheira El\u00e9trica Cadence Click - 127V",
+            "preco": "93,80",
+            "link": "https://www.amazon.com.br/dp/B0CDJ4L7CZ?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "93,80"
+        },
+        {
+            "nome": "Filtro/Refil Original de \u00c1gua Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
+            "preco": "74,36",
+            "link": "https://www.amazon.com.br/dp/B0F256HPZJ?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "74,36"
+        },
+        {
+            "nome": "Mixer Power Inox 3 em 1 600W Elgin Lunar 110V - Mixer, triturador e batedor",
+            "preco": "113,90",
+            "link": "https://www.amazon.com.br/dp/B0DCKBMVH9?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "113,90"
+        },
+        {
+            "nome": "Gato Panda KIT 5 Potes de Vidro Retangular com Tampa Herm\u00e9tica 640ml Branco ou Azul",
+            "preco": "69,00",
+            "link": "https://www.amazon.com.br/dp/B08CPW5BR2?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "69,00"
+        },
+        {
+            "nome": "Dolce Gusto Mochaccino Em C\u00e1psula Avel\u00e3 Nescaf\u00e9 Caixa 170G 10 Unidades",
+            "preco": "17,90",
+            "link": "https://www.amazon.com.br/dp/B0CN1L7B18?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "17,90"
+        },
+        {
+            "nome": "Stanley - Copo de cerveja isolado, copo empilh\u00e1vel Stay Chill de 473 ml, para bebidas quentes ou frias",
+            "preco": "76,00",
+            "link": "https://www.amazon.com.br/dp/B079Y8XFNN?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "76,00"
+        },
+        {
+            "nome": "MONDIAL Liquidificador Turbo Power, Preto, 550W, 220V - L-99 FB",
+            "preco": "94,05",
+            "link": "https://www.amazon.com.br/dp/B07QK91PTZ?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "94,05"
+        },
+        {
+            "nome": "Liquidificador 1400 Full Oster Preto 3,2L - 127V",
+            "preco": "174,60",
+            "link": "https://www.amazon.com.br/dp/B08DFCF9HW?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "174,60"
+        },
+        {
+            "nome": "Purificador de \u00c1gua Gelada Fria e Natural El\u00e9trico Compacto Eletronico placa Electrolux Filtro refil 6 meses ou 3000l Painel",
+            "preco": "654,90",
+            "link": "https://www.amazon.com.br/dp/B08X66RQ48?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "654,90"
+        },
+        {
+            "nome": "MONDIAL Sanduicheira Fast Grill & Sandwich, Preto, 750W, 110V - S-12",
+            "preco": "69,00",
+            "link": "https://www.amazon.com.br/dp/B076FDKSV6?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "69,00"
+        },
+        {
+            "nome": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 110V - AFON-12L-BI",
+            "preco": "549,00",
+            "link": "https://www.amazon.com.br/dp/B0BZJDLT6Z?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "549,00"
+        },
+        {
+            "nome": "Bolsa Termica Marmita Lancheira Grande Al\u00e7a Ombro Trabalho Passeio Academia Dois Andares (Bolsa Preta)",
+            "preco": "34,43",
+            "link": "https://www.amazon.com.br/dp/B0CYVDJDC1?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "34,43"
+        },
+        {
+            "nome": "Fritadeira Airfryer S\u00e9rie 1000 XL, Philips Walita, 6,2 litros, Tecnologia RapidAir, Preta, 2 anos de garantia, 110v - NA130/0",
+            "preco": "369,00",
+            "link": "https://www.amazon.com.br/dp/B0D98VK8PP?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "369,00"
+        },
+        {
+            "nome": "Romantic Crown Copo T\u00e9rmico com Canudo Tampa e Al\u00e7a 1,18L, Copos Garrafas Termico para viagem v\u00e1cuo dupla camada a\u00e7o inoxid\u00e1v",
+            "preco": "49,99",
+            "link": "https://www.amazon.com.br/dp/B0D9GDTM67?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "49,99"
+        },
+        {
+            "nome": "Agratto 784 - Chaleira Eletrica Inox, 220v, 1,8 Litro, Preto/inox",
+            "preco": "52,66",
+            "link": "https://www.amazon.com.br/dp/B075TGQVHT?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "52,66"
+        },
+        {
+            "nome": "MONDIAL Personal Blender, Preto/Prata, 300W, 110V - DG-01",
+            "preco": "169,00",
+            "link": "https://www.amazon.com.br/dp/B076VYNDMP?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "169,00"
+        },
+        {
+            "nome": "LYOR - Bandeja de Bambu Hire Marrom Natural 20cm - Mesa Posta - Organiza\u00e7\u00e3o - Utens\u00edlios de Cozinha - Enxoval - Decora\u00e7\u00e3o - T",
+            "preco": "18,41",
+            "link": "https://www.amazon.com.br/dp/B08X1P11KS?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "18,41"
+        },
+        {
+            "nome": "Faqueiro Tramontina Inox B\u00fazios 24 Pe\u00e7as",
+            "preco": "63,50",
+            "link": "https://www.amazon.com.br/dp/B0789M146B?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "63,50"
+        },
+        {
+            "nome": "Tramontina JOGO FACAS INOX 4PC PLENUS PRE, Preto",
+            "preco": "29,90",
+            "link": "https://www.amazon.com.br/dp/B09XFD2YMF?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "29,90"
+        },
+        {
+            "nome": "Stanley - Garrafa de \u00c1gua Aerolight com Tampa Fast Flow, Garrafa T\u00e9rmica a V\u00e1cuo para Bebidas Frias, A\u00e7o Inoxid\u00e1vel Leve, 1,1",
+            "preco": "220,00",
+            "link": "https://www.amazon.com.br/dp/B0CT5XNB5S?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "220,00"
+        },
+        {
+            "nome": "WAP Fritadeira El\u00e9trica Air Fryer GRAND WAFG2S 5,2L Temperatura Ajust\u00e1vel, Revestimento Antiaderente, 1500W 127V",
+            "preco": "199,00",
+            "link": "https://www.amazon.com.br/dp/B0FVP6LH47?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "199,00"
+        },
+        {
+            "nome": "BLACK+DECKER Mixer Multiuso Sem Fio com Haste Remov\u00edvel M150",
+            "preco": "44,90",
+            "link": "https://www.amazon.com.br/dp/B08BG687L9?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "44,90"
+        },
+        {
+            "nome": "Panela press\u00e3o el\u00e9trica Electrolux digital capacidade 6L silenciosa segura 10 travas seguran\u00e7a 15 receitas pr\u00e9-programadas 3",
+            "preco": "529,00",
+            "link": "https://www.amazon.com.br/dp/B076HYKFL7?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "529,00"
+        },
+        {
+            "nome": "MONDIAL Chaleira El\u00e9trica Pratic, Preto/Inox, 1200W, 110V - CE-06",
+            "preco": "102,41",
+            "link": "https://www.amazon.com.br/dp/B076MCNZX6?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "102,41"
+        },
+        {
+            "nome": "LYOR - Forma Quadrada de Silicone para Air Fryer Cinza 20Cm x 7Cm",
+            "preco": "22,80",
+            "link": "https://www.amazon.com.br/dp/B0BPYT6NL2?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "22,80"
+        },
+        {
+            "nome": "Pipoqueira, Pop Time, Branco, 220v, Brit\u00e2nia",
+            "preco": "149,89",
+            "link": "https://www.amazon.com.br/dp/B076X6RBGG?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "149,89"
+        },
+        {
+            "nome": "Freezer-Roll Saco Para Alimentos 3 Litros Transparente Rolo Com 50 Sacos Cada",
+            "preco": "7,47",
+            "link": "https://www.amazon.com.br/dp/B0876TV9S4?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "7,47"
+        },
+        {
+            "nome": "Filtro/Refil Original de \u00c1gua para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
+            "preco": "67,98",
+            "link": "https://www.amazon.com.br/dp/B0F256PXM8?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "67,98"
+        },
+        {
+            "nome": "MONDIAL Espremedor Premium, Preto, 30W, 220V - E-02",
+            "preco": "59,90",
+            "link": "https://www.amazon.com.br/dp/B076FGHHNG?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "59,90"
+        },
+        {
+            "nome": "Garrafa T\u00e9rmica De \u00c1gua Isolada 1000ml Quente & Frio De A\u00e7o Inox Com Al\u00e7a (Preto)",
+            "preco": "78,99",
+            "link": "https://www.amazon.com.br/dp/B0FDG9XM1M?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "78,99"
+        },
+        {
+            "nome": "Kit 10 Potes Herm\u00e9ticos de Vidro 640ml Refrat\u00e1rio para Forno Ideal para Marmitas e Conserva\u00e7\u00e3o de Alimentos",
+            "preco": "100,00",
+            "link": "https://www.amazon.com.br/dp/B0G6XGZQW2?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "100,00"
+        },
+        {
+            "nome": "Cafeteira El\u00e9trica Electrolux 15 X\u00edcaras Efficient (ECM10)",
+            "preco": "109,00",
+            "link": "https://www.amazon.com.br/dp/B09CC72K1X?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "109,00"
+        },
+        {
+            "nome": "LUMAI T\u00e1bua de Corte para Cozinha Dupla Face A\u00e7o Inoxid\u00e1vel e PP, Superf\u00edcie Higi\u00eanica para Carnes, Frutas e Vegetais, Afiado",
+            "preco": "0,00",
+            "link": "https://www.amazon.com.br/dp/B0DMP49T2B?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "0,00"
+        },
+        {
+            "nome": "Frigideira Grande Em Cer\u00e2mica Cabo De Madeira Fundo Indu\u00e7\u00e3o Fog\u00e3o a G\u00e1s El\u00e9trico e Indu\u00e7\u00e3o Saud\u00e1vel Frita Sem Usar \u00d3leo Dur\u00e1v",
+            "preco": "62,90",
+            "link": "https://www.amazon.com.br/dp/B0FDLHZNS6?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "62,90"
+        },
+        {
+            "nome": "Gato Panda Kit 6 Potes de Vidro Herm\u00e9tico 640ml Borossilicato com Tampa 4 Travas \u2013 Recipiente Retangular para Marmita, Micro-",
+            "preco": "74,00",
+            "link": "https://www.amazon.com.br/dp/B08CPLKQ32?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "74,00"
+        },
+        {
+            "nome": "Agratto, 783, Chaleira El\u00e9trica, 127v, Preto/Inox",
+            "preco": "46,60",
+            "link": "https://www.amazon.com.br/dp/B075THG2KJ?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "46,60"
+        },
+        {
+            "nome": "Mixer Philco PMX2000 3 em 1 Inox 800W 220V",
+            "preco": "209,90",
+            "link": "https://www.amazon.com.br/dp/B0CFM67MPS?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "209,90"
+        },
+        {
+            "nome": "Micro-ondas 20L Branco MasterCook Midea 110V",
+            "preco": "425,43",
+            "link": "https://www.amazon.com.br/dp/B0FGZ6FCGY?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "425,43"
+        },
+        {
+            "nome": "Cafeteira El\u00e9trica Electrolux inox filtro permanente removivel capacidade 1,2L 30 xicaras fun\u00e7\u00e3o timer painel digital desliga",
+            "preco": "198,55",
+            "link": "https://www.amazon.com.br/dp/B09SVPDX3G?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "198,55"
+        },
+        {
+            "nome": "Brit\u00e2nia SANDUICHEIRA E GRILL PRESS 127V, BGR27I",
+            "preco": "135,79",
+            "link": "https://www.amazon.com.br/dp/B09WWY48B7?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "135,79"
+        },
+        {
+            "nome": "Pipoqueira Popflix, Mondial, Branco, 1200W, 110V - PP-04",
+            "preco": "139,99",
+            "link": "https://www.amazon.com.br/dp/B07K7YCSZ8?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "139,99"
+        },
+        {
+            "nome": "Fritadeira Airfryer Digital S\u00e9rie 2000 XL, Philips Walita, 6,2 litros, Tecnologia RapidAir, Preta, 2 anos de garantia, 110v,",
+            "preco": "459,00",
+            "link": "https://www.amazon.com.br/dp/B0D98VWP2V?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "459,00"
+        },
+        {
+            "nome": "MONDIAL Extrator de Sucos Turbo Premium Preto/Inox, 250W, Bivolt - E-10",
+            "preco": "149,89",
+            "link": "https://www.amazon.com.br/dp/B0764H7W59?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "149,89"
+        },
+        {
+            "nome": "Fritadeira Airfryer Forno Philips Walita, S\u00e9rie 5000, 2 anos de garantia, 1600W, 110v - AI551/09",
+            "preco": "668,47",
+            "link": "https://www.amazon.com.br/dp/B0DD1KD5JP?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "668,47"
+        },
+        {
+            "nome": "Frigideira Rochedo Stone Pro 24cm Preto com Efeito Pedra e Antiaderente Minerium, Alta Resist\u00eancia e Durabilidade, Cabos Ergo",
+            "preco": "67,75",
+            "link": "https://www.amazon.com.br/dp/B0DKG4VZ3Q?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "67,75"
+        },
+        {
+            "nome": "Mimo Style Esp\u00e1tula de Silicone Preto, Material de Silicone Resistente e Flex\u00edvel, Suporta Temperaturas de At\u00e9 220\u00baC, Pr\u00e1tica",
+            "preco": "10,90",
+            "link": "https://www.amazon.com.br/dp/B07D1K5BVP?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "10,90"
+        },
+        {
+            "nome": "Oster Blender Power com 2 Jarras To Go 220V",
+            "preco": "138,00",
+            "link": "https://www.amazon.com.br/dp/B0DPNH1FXB?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "138,00"
+        },
+        {
+            "nome": "Electrolux Air Fryer Forno 5 x 1 12L 1700W Digital Espeto Girat\u00f3rio 2 Bandejas Antiaderentes 10 fun\u00e7\u00f5es 7 Receitas aviso sono",
+            "preco": "749,90",
+            "link": "https://www.amazon.com.br/dp/B0BYK9KP3W?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "749,90"
+        },
+        {
+            "nome": "Forminha de Picol\u00e9 Buba Divertidas Livres de BPA Infantil Sortido",
+            "preco": "25,47",
+            "link": "https://www.amazon.com.br/dp/B0C6BZ9QTR?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "25,47"
+        }
+    ],
+    "alertas": 0
+}
