@@ -1,183 +1,161 @@
-/* Isso faz os cards ficarem um do lado do outro */
+/* --- CONFIGURAÇÕES GERAIS --- */
+:root {
+    --cor-fundo: #70fb0547;       /* Fundo suave */
+    --cor-fundo-container: #136902; /* Fundo escuro elegante */
+    --cor-card: #12a20dee;        /* Verde dos cards */
+    --cor-texto-escuro: #060606;
+    --cor-destaque-btn: #01014b;  /* Azul escuro profissional */
+    --cor-amazon: #f5a020;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto-escuro);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- ESTRUTURA PRINCIPAL --- */
 .container-dashboard {
     display: flex;
-    flex-direction: column; /* Força um bloco abaixo do outro */
+    flex-direction: column;
     gap: 30px;
     padding: 20px;
-    background-color: #136902; /* Cor de fundo escura e elegante */
+    background-color: var(--cor-fundo-container);
     min-height: 100vh;
 }
-/* Estilo da fileira de cards no topo */
+
+/* Alinhamento dos Cards de Status no Topo */
 .sessao-cards {
     display: flex;
     justify-content: space-between;
-    gap: 60px;
+    gap: 20px;
     width: 100%;
 }
-/* Container dos cards para ficarem lado a lado no topo */
-.cards-topo {
-    display: flex;
-    justify-content: space-between; /* Espalha os cards na horizontal */
-    gap: 15px;
-}
 
-:root {
-    --cor-fundo: #70fb0547;       /* Cor de fundo do site */
-    --cor-card: #0df6e6c7;        /* Cor de fundo dos blocos */
-    --cor-texto: #060606;       /* Cor do texto */
-    --cor-destaque: #0a0a0a;    /* Cor do botão e detalhes */
-}
-
-/* Aplicando as variáveis no site */
-body {
-    background-color: var(--cor-fundo);
-    color: var(--cor-texto);
-    font-family: sans-serif;
-}
-
-/* Estilo básico do card */
 .card {
     flex: 1;
-    background-color: #12a20dee; /* Verde água original */
+    background-color: var(--cor-card);
     padding: 20px;
     border-radius: 15px;
     text-align: center;
     box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-    color: #1a2a40; /* Texto escuro para contrastar com o verde */
+    color: #1a2a40;
 }
 
-.card h3 { margin: 0; font-size: 1.1rem; }
+.card h3 { margin: 0; font-size: 1rem; text-transform: uppercase; }
 .card p { font-size: 1.8rem; font-weight: bold; margin: 10px 0 0 0; }
 
-/* Estilo do texto dentro do card */
-.valor {
-    font-size: 24px;
-    font-weight: bold;
-    color: #ff7904;
-}
-footer {
-    background-color: #333; /* Fundo escuro */
-    color: rgb(14, 14, 14);           /* Texto branco */
-    padding: 30px;          /* Espaçamento interno */
-    margin-top: 50px;       /* Distância do conteúdo principal */
-    text-align: center;     /* Centraliza tudo */
-    font-size: 0.9em;       /* Fonte levemente menor */
-    border-top: 5px solid #4CAF50; /* Uma linha verde elegante no topo */
-}
-
+/* --- BOTÃO DE DISPARO --- */
 .acoes {
     text-align: center;
     margin: 30px;
 }
 
 #btn-disparo {
-    background-color: #4caf4e; /* Verde de sucesso */
-    color: rgb(10, 10, 10);
-    padding: 15px 30px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 18px;
-    transition: background 0.3s;
-}
-
-#btn-disparo:hover {
-    background-color: #45a049; /* Fica um pouco mais escuro ao passar o mouse */
-}
-.acoes {
-    text-align: center;
-    margin: 30px;
-}
-
-#btn-disparo {
-    background-color: #01014b; /* Verde de sucesso */
+    background-color: var(--cor-destaque-btn);
     color: white;
     padding: 15px 30px;
     border: none;
-    border-radius: 5px;
+    border-radius: 8px;
     cursor: pointer;
     font-size: 18px;
-    transition: background 0.3s;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
 }
 
 #btn-disparo:hover {
-    background-color: #45a049; /* Fica um pouco mais escuro ao passar o mouse */
+    background-color: #45a049; /* Muda para verde ao interagir */
+    transform: translateY(-2px);
 }
 
-.container-tabela {
-    margin-top: 30px;
-    background-color: rgb(10, 10, 10);
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(248, 3, 3, 0.1);
-
+/* --- GAVETAS (DETAILS / SUMMARY) --- */
+details {
+    background: #f9f9f9;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
 }
 
+summary {
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-.sessao-tabela table {
-    font-family: 'Inter', sans-serif;
-    font-size: 18px; /* Ajusta o tamanho se preferir */
-    color: #000005d2; /* Um cinza escuro para não cansar a vista */
+summary:hover {
+    color: var(--cor-amazon);
+}
+
+.badge {
+    background: #333;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* --- TABELAS --- */
+.tabela-scroll {
+    max-height: 400px;
+    overflow-y: auto;
+    margin-top: 15px;
+    background-color: white; /* Fundo branco para leitura clara */
+    border-radius: 5px;
+}
+
+table {
     width: 100%;
     border-collapse: collapse;
-}
-
-/* Links e Botões */
-td a { color: #090c01; text-decoration: none; font-weight: 500; }
-td a:hover { text-decoration: underline; }
-
-.btn-comprar {
-    background-color: #f5a020;
-    color: rgb(248, 19, 19);
-    border: none;
-    padding: 8px 15px;
-    border-radius: 6px;
-    cursor: pointer;
-    font-size: 0.8rem;
+    color: #333;
 }
 
 th {
-    background-color: #f1f1edfe;
-    color: #080808;
+    background-color: #f1f1ed;
+    padding: 12px;
+    text-align: left;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
 }
 
 tr:hover {
-    background-color: #09f72d; /* Efeito visual ao passar o mouse */
+    background-color: #e2f9e1; /* Verde bem clarinho para não cansar a vista */
 }
+
+/* Botão de Link na Tabela */
 .btn-comprar {
-    background-color: #e8eb48; /* Cor da Amazon */
-    color: rgb(7, 7, 7);
-    padding: 5px 10px;
+    background-color: var(--cor-amazon);
+    color: #000;
+    padding: 6px 12px;
     border-radius: 5px;
     text-decoration: none;
-    font-size: 12px;
-    transition: 0.3s;
+    font-size: 0.8rem;
+    font-weight: bold;
+    display: inline-block;
 }
 
 .btn-comprar:hover {
     background-color: #e68a00;
+    color: #fff;
 }
 
-.sessao-tabela h2 {
-    color: #333;
-    margin-bottom: 20px;
-    text-align: center;}
-
-.sessao-tabela th {
-    font-family: 'Verdana', sans-serif;
-    text-transform: uppercase; /* Deixa em caixa alta */
-    letter-spacing: 1px; /* Espaçamento entre as letras */
+/* --- RODAPÉ --- */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 30px;
+    margin-top: 50px;
+    text-align: center;
+    border-top: 5px solid #4CAF50;
 }
-
-#tabela-corpo td a {
-    font-family: 'Arial', sans-serif; /* Uma fonte mais "pesada" */
-    font-size: 15px;
-    text-decoration: none;
-}
-
-#tabela-corpo td a:hover {
-    text-decoration: underline;
-    color: #fa0404; /* Muda o azul quando passa o mouse */
-}
-
-

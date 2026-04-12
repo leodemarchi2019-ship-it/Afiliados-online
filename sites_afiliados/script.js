@@ -1,97 +1,77 @@
-document.addEventListener("DOMContentLoaded", function() {
+// --- PARTE 1: Configurações ---
+const URL_AMAZON = 'dados_amazon.json';
+const URL_ML = 'dados_ml.json';
+
+// --- PARTE 2: O Motor (Função que cria a tabela) ---
+function renderizarTabela(lista, containerId, badgeId) {
+    const container = document.getElementById(containerId);
+    const badge = document.getElementById(badgeId);
     
-    async function carregarDados() {
-        try {
-            const resposta = await fetch('./dados.json?v=' + Date.now());
-            const dados = await resposta.json(); 
-            const listaDeProdutos = dados.lista; // Aqui pegamos a lista do objeto
-
-            const tabela = document.getElementById('tabela-corpo');
-
-            if (!tabela) {
-                console.error("ERRO: Não encontrei o ID 'tabela-corpo'!");
-                return;
-            }
-            
-            // CORREÇÃO 1: Verificamos se listaDeProdutos é o array
-            if (listaDeProdutos && Array.isArray(listaDeProdutos)) {    
-                tabela.innerHTML = ""; 
-                let totalPromocoes = 0;
-
-                listaDeProdutos.forEach(prod => {
-                    let estiloLinha = "";
-                    let seta = "";
-
-                    if (prod.status === "baixou") {
-                        estiloLinha = "background-color: #d4edda; color: #155724;"; 
-                        seta = "⬇️ ";
-                        totalPromocoes++;
-                    } else if (prod.status === "subiu") {
-                        estiloLinha = "background-color: #f70418; color: #721c24;";
-                        seta = "⬆️ ";
-                    }
-
-                    const linha = ` 
-                        <tr style="${estiloLinha}">
-                            <td>${seta} <a href="${prod.link}" target="_blank">${prod.nome}</a></td>
-                            <td style="text-decoration: line-through; color: #888;">R$ ${prod.preco_antigo}</td> <td style="font-weight: bold;">R$ ${prod.preco}</td> <td>
-                                <button class="btn-copiar" data-link="${prod.link}">
-                                    Copiar
-                                </button>
-                            </td>
-                        </tr>
-                    `;
-                    tabela.innerHTML += linha;
-                });
-
-                // Attach event listeners to copy buttons
-                document.querySelectorAll('.btn-copiar').forEach(btn => {
-                    btn.addEventListener('click', () => {
-                        copiarLink(btn.dataset.link);
-                    });
-                });
-
-                // --- ATUALIZAÇÃO DOS CARDS ---
-
-                // Alertas
-                const elementoAlerta = document.getElementById('total-alertas');
-                if (elementoAlerta) {
-                    elementoAlerta.innerText = totalPromocoes;
-                    const cardAlerta = document.getElementById('card-alertas');
-                    if (cardAlerta) {
-                        cardAlerta.style.backgroundColor = totalPromocoes > 0 ? "#2ecc71" : "#40E0D0";
-                    }
-                }
-
-                // CORREÇÃO 2: Total de Produtos
-                const elementoProdutos = document.getElementById('total-produtos');
-                if (elementoProdutos) {
-                    elementoProdutos.innerText = listaDeProdutos.length;
-                }
-
-                // Status
-                const elementoStatus = document.getElementById('status-dashboard'); 
-                if (elementoStatus) {
-                    elementoStatus.innerText = dados.status || "Online";
-                }
-
-            } else {
-                console.warn("Aviso: O JSON não tem uma 'lista' válida.");
-            }
-
-        } catch (erro) {
-            console.error("Erro ao carregar dados:", erro);
-        }
+    // Atualiza o contador na barra (badge)
+    if (badge) {
+        badge.innerText = lista ? lista.length : 0;
     }
 
-    carregarDados();
-    setInterval(carregarDados, 5000); 
-});
+    if (!lista || lista.length === 0) {
+        container.innerHTML = "<p>Aguardando dados desta loja...</p>";
+        return;
+    }
 
-function copiarLink(link) {
-    navigator.clipboard.writeText(link).then(() => {
-        alert("Link de afiliado copiado!");
+    let tabelaHtml = `
+        <table class="tabela-vendas">
+            <thead>
+                <tr>
+                    <th>Produto</th>
+                    <th>Preço</th>
+                    <th>Ação</th>
+                </tr>
+            </thead>
+            <tbody>
+    `;
+
+    lista.forEach(item => {
+        tabelaHtml += `
+            <tr>
+                <td>${item.nome}</td>
+                <td>R$ ${item.preco}</td>
+                <td><a href="${item.link}" target="_blank" class="btn-link">Ver</a></td>
+            </tr>
+        `;
     });
+
+    tabelaHtml += '</tbody></table>';
+    container.innerHTML = tabelaHtml;
 }
 
+// --- PARTE 3: O Comandante (Busca os dados e distribui) ---
+async function atualizarDashboard() {
+    try {
+        // Buscamos os dois arquivos JSON ao mesmo tempo
+        const [resAmazon, resML] = await Promise.all([
+            fetch(URL_AMAZON).catch(() => null),
+            fetch(URL_ML).catch(() => null)
+        ]);
+
+        // Processa Amazon
+        let dadosA = { lista: [] };
+        if (resAmazon && resAmazon.ok) {
+            dadosA = await resAmazon.json();
+        }
+        renderizarTabela(dadosA.lista, 'tabela-amazon-container', 'count-amazon');
+
+        // Processa Mercado Livre
+        let dadosM = { lista: [] };
+        if (resML && resML.ok) {
+            dadosM = await resML.json();
+        }
+        renderizarTabela(dadosM.lista, 'tabela-ml-container', 'count-ml');
+
+        const total = (dadosA.lista ? dadosA.lista.length : 0) + (dadosM.lista ? dadosM.lista.length : 0);
+        document.getElementById('total-produtos').innerText = total;
+    } catch (erro) {
+        console.error("Erro crítico ao carregar lojas:", erro);
+    }
+}
+
+window.onload = atualizarDashboard;
 

@@ -1,8 +1,10 @@
+import json
+import os
+import re
+import time
+from playwright.sync_api import sync_playwright
+
 def executar_raspagem():
-    import json
-    import os
-    import re
-    from playwright.sync_api import sync_playwright
 
     resultado = []
     historico_precos = {} # Garante que comece vazio se der erro
@@ -15,12 +17,12 @@ def executar_raspagem():
 
     caminho_atual = os.path.dirname(os.path.abspath(__file__))
     caminho_projeto = os.path.dirname(caminho_atual) 
-    caminho_arquivo = os.path.join(caminho_projeto, 'sites_afiliados', 'dados.json')
+    diretorio_script = os.path.join(caminho_projeto, 'sites_afiliados', 'dados.json')
 
     # --- PASSO 1: CARREGAR MEMÓRIA (DADOS ANTIGOS) ---
     
     try:
-        with open(caminho_arquivo, 'r', encoding='utf-8') as f:
+        with open(diretorio_script, 'r', encoding='utf-8') as f:
             conteudo = json.load(f)
             
             # Ajuste crucial: Pegar a lista de dentro do objeto
@@ -104,11 +106,16 @@ def executar_raspagem():
             browser.close() # O navegador fecha aqui, DEPOIS do loop for
 
     # --- PASSO 4: SALVAR O ARQUIVO FINAL ---
-    try:
-        with open(caminho_arquivo, 'w', encoding='utf-8') as f:
-            json.dump(resultado, f, indent=4, ensure_ascii=False)
-        print(f"✅ Sucesso! {len(resultado)} produtos salvos em: {caminho_arquivo}")
-    except Exception as e:
-        print(f"❌ Erro ao salvar: {e}")
 
+    # Verifica se 'resultado' existe e é uma lista antes de tentar medir o tamanho
+    quantidade = len(resultado) if resultado is not None else 0
+
+    dados_para_salvar = {
+        "lista": resultado if resultado is not None else [], 
+        "ultima_atualizacao": time.strftime("%H:%M:%S")
+    }
+
+    # ... código de salvamento com 'with open' ...
+
+    print(f"✅ Processado! {quantidade} itens encontrados.")
     return resultado
