@@ -159,3 +159,19 @@ footer {
     text-align: center;
     border-top: 5px solid #4CAF50;
 }
+
+/* No teu style.css */
+.status-baixou {
+    color: #def109; /* Verde */
+    font-weight: bold;
+}
+.status-subiu {
+    color: #e74c3c; /* Vermelho */
+}
+
+/* Deixar a tabela organizada com as 4 colunas */
+.tabela-vendas th, .tabela-vendas td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}

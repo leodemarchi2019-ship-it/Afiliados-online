@@ -8,10 +8,8 @@ function renderizarTabela(lista, containerId, badgeId) {
     const badge = document.getElementById(badgeId);
     
     // Atualiza o contador na barra (badge)
-    if (badge) {
-        badge.innerText = lista ? lista.length : 0;
-    }
-
+    if (badge) badge.innerText = lista ? lista.length : 0;
+    
     if (!lista || lista.length === 0) {
         container.innerHTML = "<p>Aguardando dados desta loja...</p>";
         return;
@@ -22,7 +20,7 @@ function renderizarTabela(lista, containerId, badgeId) {
             <thead>
                 <tr>
                     <th>Produto</th>
-                    <th>Preço</th>
+                    <th>Preço Antigo</th> <th>Preço Atual</th>
                     <th>Ação</th>
                 </tr>
             </thead>
@@ -30,17 +28,35 @@ function renderizarTabela(lista, containerId, badgeId) {
     `;
 
     lista.forEach(item => {
-        tabelaHtml += `
-            <tr>
-                <td>${item.nome}</td>
-                <td>R$ ${item.preco}</td>
-                <td><a href="${item.link}" target="_blank" class="btn-link">Ver</a></td>
-            </tr>
-        `;
+    let icone = "";
+    let classeStatus = "";
+    let decoracaoAntigo = "";
+
+    if (item.status === 'baixou') {
+        icone = '<i class="fas fa-arrow-down" style="color: #27ae60;"></i> '; // Seta verde para baixo
+        classeStatus = 'preco-baixo';
+        decoracaoAntigo = 'style="text-decoration: line-through; opacity: 0.6;"';
+    } else if (item.status === 'subiu') {
+        icone = '<i class="fas fa-arrow-up" style="color: #e74c3c;"></i> '; // Seta vermelha para cima
+        classeStatus = 'preco-alto';
+    }
+
+    tabelaHtml += `
+        <tr>
+            <td>${item.nome}</td>
+            <td ${decoracaoAntigo}>R$ ${item.preco_antigo}</td>
+            <td class="${classeStatus}">
+                <strong>${icone}R$ ${item.preco}</strong>
+            </td>
+            <td><a href="${item.link}" target="_blank" class="btn-link">Ver</a></td>
+        </tr>
+    `;
     });
 
-    tabelaHtml += '</tbody></table>';
-    container.innerHTML = tabelaHtml;
+    container.innerHTML = tabelaHtml + `
+            </tbody>
+        </table>
+    `;
 }
 
 // --- PARTE 3: O Comandante (Busca os dados e distribui) ---
@@ -74,4 +90,3 @@ async function atualizarDashboard() {
 }
 
 window.onload = atualizarDashboard;
-

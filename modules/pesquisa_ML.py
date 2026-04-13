@@ -3,7 +3,23 @@ import json
 import time
 import os
 
+def limpar_preco(preco_str):
+    """Remove formatting characters and converts price string to float."""
+    if isinstance(preco_str, (int, float)):
+        return float(preco_str)
+    return float(preco_str.replace('.', '').replace(',', '.').strip())
+
 def buscar_mercado_livre():
+    
+    historico_ml = {}
+    try:
+        with open('sites_afiliados/dados_ml.json', 'r', encoding='utf-8') as f:
+            conteudo = json.load(f)
+            for item in conteudo.get('lista', []):
+                historico_ml[item['nome']] = item['preco']
+    except:
+        print("Iniciando novo histórico para o Mercado Livre")
+        
     # 1. Localização Inteligente
     diretorio_do_script = os.path.dirname(os.path.abspath(__file__))
     pasta_raiz = os.path.abspath(os.path.join(diretorio_do_script, ".."))
@@ -25,6 +41,7 @@ def buscar_mercado_livre():
 
         produtos = page.query_selector_all('li.ui-search-layout__item')
         lista_produtos = []
+        resultado_ml = []
 
         for prod in produtos:
             try:
@@ -36,15 +53,31 @@ def buscar_mercado_livre():
 
                 link_elem = prod.query_selector('a')
                 link = link_elem.get_attribute('href') if link_elem else "#"
+                
+                preco_atual = preco
+                status = "igual"
+                preco_antigo = preco_atual # Valor inicial
 
-                if nome != "Produto sem nome":
-                    lista_produtos.append({
-                        "nome": nome,
-                        "preco": preco,
-                        "link": link,
-                        "loja": "Mercado Livre",
-                        "status": "novo"
-                    })
+                if nome in historico_ml:
+                    p_antigo_num = limpar_preco(historico_ml[nome])
+                    p_novo_num = limpar_preco(preco_atual)
+
+                    if p_novo_num < p_antigo_num:
+                        status = "baixou"
+                    elif p_novo_num > p_antigo_num:
+                        status = "subiu"
+                    
+                    preco_antigo = historico_ml[nome]
+
+                # 3. Adicionar ao resultado final
+                resultado_ml.append({
+                    "nome": nome,
+                    "preco": preco_atual,
+                    "preco_antigo": preco_antigo,
+                    "status": status,
+                    "link": link
+                })
+                    
             except Exception:
                 continue
 
@@ -60,16 +93,20 @@ def buscar_mercado_livre():
         caminho_final = os.path.join(pasta_raiz, "sites_afiliados", "dados_ml.json")
 
         # Garante que os dados estão prontos
+        # --- PARTE FINAL: SALVAMENTO ---
+        
+        # 1. Ajuste importante: Usar a lista que foi preenchida (resultado_ml)
         dados_salvar = {
-            "lista": lista_produtos,
+            "lista": resultado_ml,  # <--- Aqui estava 'lista_produtos'
             "ultima_atualizacao": time.strftime("%H:%M:%S")
         }
            
-        # 4. Salva o arquivo
+        # 2. Salva o arquivo (o caminho_final já está configurado corretamente)
         with open(caminho_final, 'w', encoding='utf-8') as f:
             json.dump(dados_salvar, f, ensure_ascii=False, indent=4)
 
-    print(f"✅ Sucesso! Arquivo salvo em: {caminho_final}")  
+    print(f"✅ Sucesso! {len(resultado_ml)} itens do Mercado Livre processados.")
+    print(f"📁 Arquivo salvo em: {caminho_final}")
     
 if __name__ == "__main__":
     buscar_mercado_livre()

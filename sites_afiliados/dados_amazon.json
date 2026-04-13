@@ -6,15 +6,15 @@
             "nome": "Electrolux Kit 12 Potes Herméticos de Plástico Retangulares, Multiuso, Vedação Silicone, BPA Free, Porta Mantimentos",
             "preco": "79,90",
             "link": "https://www.amazon.com.br/dp/B09XJL4B9H?tag=leonardodemar-20",
-            "status": "igual",
-            "preco_antigo": "79,90"
+            "status": "baixou",
+            "preco_antigo": "799,90"
         },
         {
             "nome": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
             "preco": "64,90",
             "link": "https://www.amazon.com.br/dp/B0F256HPZJ?tag=leonardodemar-20",
-            "status": "igual",
-            "preco_antigo": "64,90"
+            "status": "subiu",
+            "preco_antigo": "6,90"
         },
         {
             "nome": "Sanduicheira Elétrica Cadence Click - 127V",
@@ -189,7 +189,7 @@
             "preco": "643,70",
             "link": "https://www.amazon.com.br/dp/B08X66RQ48?tag=leonardodemar-20",
             "status": "igual",
-            "preco_antigo": "643,70"
+            "preco_antigo": "0,00"
         },
         {
             "nome": "Panela de Pressão Tramontina Vancouver Effect em Alumínio com Revestimento Interno e Externo em Antiaderente Starflon Max Pre",
@@ -199,18 +199,18 @@
             "preco_antigo": "180,15"
         },
         {
-            "nome": "Pipoqueira Popflix, Mondial, Vermelho, 1200W, 110V - PP-03",
-            "preco": "139,00",
-            "link": "https://www.amazon.com.br/dp/B07G1HWM9D?tag=leonardodemar-20",
-            "status": "igual",
-            "preco_antigo": "139,00"
-        },
-        {
             "nome": "Balança de Cozinha Digital Premium Gourmet Resistente à Água Portátil Base Antiderrapante Visor de Alta Definição Pesagem Pre",
             "preco": "19,00",
             "link": "https://www.amazon.com.br/dp/B0G64VQYRM?tag=leonardodemar-20",
             "status": "igual",
             "preco_antigo": "19,00"
+        },
+        {
+            "nome": "Pipoqueira Popflix, Mondial, Vermelho, 1200W, 110V - PP-03",
+            "preco": "139,00",
+            "link": "https://www.amazon.com.br/dp/B07G1HWM9D?tag=leonardodemar-20",
+            "status": "igual",
+            "preco_antigo": "139,00"
         },
         {
             "nome": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
@@ -235,10 +235,10 @@
         },
         {
             "nome": "Chaleira Elétrica 1,8l Inox Desligamento Automatico Cor Aço 110v",
-            "preco": "37,00",
+            "preco": "38,60",
             "link": "https://www.amazon.com.br/dp/B0D2S1VBQP?tag=leonardodemar-20",
             "status": "igual",
-            "preco_antigo": "37,00"
+            "preco_antigo": "38,60"
         },
         {
             "nome": "Kit 10 Potes de Vidro Herméticos 640ml com 4 Travas Ideal para Marmitas e Conservação de Alimentos, Vedação Total, Refratário",
@@ -322,7 +322,7 @@
             "preco": "59,50",
             "link": "https://www.amazon.com.br/dp/B0FTWCQ5W7?tag=leonardodemar-20",
             "status": "igual",
-            "preco_antigo": "59,50"
+            "preco_antigo": "0,00"
         },
         {
             "nome": "Filtro de Papel para Coador de Café V60, Tamanho 02, Pacote com 100 Hario 0 Branco(Pacote pode variar)",

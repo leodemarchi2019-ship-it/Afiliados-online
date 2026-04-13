@@ -13,11 +13,15 @@ def executar_raspagem():
     # --- PASSO 0: FUNÇÃO AUXILIAR E CAMINHOS ---
     def limpar_preco(valor_str):
         if not valor_str: return 0.0
-        return float(valor_str.replace(".", "").replace(",", "."))
+        apenas_numeros = re.sub(r'[^\d,]', '', valor_str)
+        try:
+            return float(apenas_numeros.replace('.', '').replace(',', '.'))
+        except:
+            return 0.0
 
     caminho_atual = os.path.dirname(os.path.abspath(__file__))
     caminho_projeto = os.path.dirname(caminho_atual) 
-    diretorio_script = os.path.join(caminho_projeto, 'sites_afiliados', 'dados.json')
+    diretorio_script = os.path.join(caminho_projeto, 'sites_afiliados', 'dados_amazon.json')
 
     # --- PASSO 1: CARREGAR MEMÓRIA (DADOS ANTIGOS) ---
     
@@ -62,6 +66,7 @@ def executar_raspagem():
                     nome = nome_el.get_attribute('alt') if nome_el else "Produto sem nome"
 
                     # Captura Preço
+                    
                     preco = "0,00"
                     preco_el = item.query_selector('._cDEzb_p13n-sc-price_3mJ9Z')
                     if preco_el:
@@ -69,18 +74,20 @@ def executar_raspagem():
                         preco = re.sub(r'[^0-9,.]', '', texto_sujo).strip('.')
 
                     # --- PASSO 3: INTELIGÊNCIA DE COMPARAÇÃO ---
+                    
                     status_preco = "igual"
+                    preco_antigo_salvo = "0,00"
                     if nome in historico_precos:
                         p_antigo = limpar_preco(historico_precos[nome])
                         p_novo = limpar_preco(preco)
+                        
+                        preco_antigo_salvo = historico_precos[nome] # Guarda para exibir no dashboard
                         
                         if p_novo < p_antigo:
                             status_preco = "baixou"
                         elif p_novo > p_antigo:
                             status_preco = "subiu"
-                            
-                    preco_antigo_exibir = historico_precos.get(nome, preco) # Se não existir histórico, usa o preço atual
-
+                   
                     # Captura Link
                     link_el = item.query_selector('a.a-link-normal')
                     link_url = link_el.get_attribute('href') if link_el else ""
@@ -95,7 +102,7 @@ def executar_raspagem():
                             "preco": preco.strip(),
                             "link": link_final.strip(),
                             "status": status_preco,
-                            "preco_antigo": preco_antigo_exibir.strip(),
+                            "preco_antigo": preco_antigo_salvo.strip(),
                         })
 
                 except Exception as e:
